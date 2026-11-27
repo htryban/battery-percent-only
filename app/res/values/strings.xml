@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Battery Percent Only</string>
+    <string name="description">Hides the status bar battery icon and keeps the percentage. The text turns green while charging and yellow in Battery Saver.</string>
+</resources>
