@@ -59,5 +59,18 @@ provides them at runtime.
 
 ## License
 
-MIT. `app/libxposed-api` is from [libxposed](https://github.com/libxposed/api)
-(Apache 2.0).
+Copyright (C) 2026 Henry Tryban
+
+Battery Percent Only is free software: you can redistribute it and/or modify it under the terms of
+the [GNU General Public License, version 3](LICENSE). Anyone who shares this module or a version
+of it must share its full source under the same license. Versions before this license change
+(commit `72c4dd1` and earlier) were released under the MIT License.
+
+`app/libxposed-api` is from [libxposed](https://github.com/libxposed/api), under the Apache
+License 2.0. It keeps its own license file.
+
+### Name
+
+The license covers the code, not the Battery Percent Only name or its application ID. Use them
+only to refer to this module or in unmodified builds of it. If you publish a modified version,
+give it a different name and application ID so it isn't mistaken for this one.
