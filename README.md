@@ -1,3 +1,5 @@
+<img src="docs/icon.png" width="128" alt="Battery Percent Only icon">
+
 # Battery Percent Only
 
 An LSPosed module for Android's System UI that hides the battery icon in the
@@ -69,8 +71,8 @@ of it must share its full source under the same license. Versions before this li
 `app/libxposed-api` is from [libxposed](https://github.com/libxposed/api), under the Apache
 License 2.0. It keeps its own license file.
 
-### Name
+### Name and icon
 
-The license covers the code, not the Battery Percent Only name or its application ID. Use them
-only to refer to this module or in unmodified builds of it. If you publish a modified version,
-give it a different name and application ID so it isn't mistaken for this one.
+The license covers the code, not the Battery Percent Only name, its icon or its application ID. Use
+them only to refer to this module or in unmodified builds of it. If you publish a modified version,
+give it a different name, icon and application ID so it isn't mistaken for this one.
